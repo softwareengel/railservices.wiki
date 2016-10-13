@@ -4,7 +4,9 @@ Request a rgc service with a geo position to get a list of possible / reasonable
 
 Testserver und Request: 
 
-`http://rs.softwareengel.de:8090/railservice/api/1/reversegeocode?p=48.416298%2C9.8952116&type=json&distkm=40&count=10&cache=0&key=xxx`
+[http://rs.softwareengel.de:8090/railservice/api/1/reversegeocode?p=48.416298%2C9.8952116&type=json&distkm=40&count=10&cache=0&key=xxx]
+(http://rs.softwareengel.de:8090/railservice/api/1/reversegeocode?p=48.416298%2C9.8952116&type=json&distkm=40&count=10&cache=0&key=xxx)
+
 
 Response:
 
