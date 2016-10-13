@@ -15,7 +15,7 @@ Response:
       `"count": ["2"],`
       `"distkm": ["40"],`
       `"type": ["json"],`
-      `"key": ["9ddd3e0b82735e701213bb6674978680"]`
+      `"key": ["xxx"]`
    `},`
    `"results":    [`
             `{`
