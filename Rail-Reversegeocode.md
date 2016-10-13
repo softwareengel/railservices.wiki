@@ -1,6 +1,13 @@
-# Aim
+# Aim: Request a rgc service with a geo position to get a list of possible / reasonable responses
 
-Request a rgc service with a geo position to get a list of possible / reasonable responses
+## Parameter 
+
+* p: List of Points (lan, lon) - currently pnly one point is supported 
+* type: only json currently supported
+* distkm: radius distance for search 
+* count: maximum number of results 
+* cache: 1 or 0 meads to use cache or not 
+* key: user key / smply reqest a key per mail 
 
 Testserver und Request: 
 
