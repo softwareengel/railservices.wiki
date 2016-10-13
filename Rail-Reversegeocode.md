@@ -7,7 +7,9 @@
 * distkm: radius distance for search 
 * count: maximum number of results 
 * cache: 1 or 0 meads to use cache or not 
-* key: user key / smply reqest a key per mail 
+* key: user key 
+
+If you want to use the tex´st-server simply reqest a key per mail.
 
 Testserver und Request: 
 
