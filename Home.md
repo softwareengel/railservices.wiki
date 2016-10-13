@@ -9,7 +9,7 @@ Use data to show current and historic data of rail bound traffic
 * POI for railway (next stop, direction)
 * show me rail path between two or many points in history (exactly your path and distance)
 * use hitorical data to forcast/ predict some future events
-* beeing fast / TEstserver calculating at the moment only for europe
+* beeing fast / Testserver calculating at the moment only for europe
 
 
 # Usage 
