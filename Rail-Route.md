@@ -14,7 +14,7 @@ If you want to use the test-server simply reqest a key per mail.
 
 ## Example response
 
-
+![](https://github.com/softwareengel/railservices/blob/master/doc/img/earth-route-1.jpg)
 
 `<kml xmlns="http://www.opengis.net/kml/2.2">`
    `<Document>`
