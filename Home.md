@@ -12,8 +12,12 @@ Use data to show current and historic data of rail bound traffic
 
 # Usage 
 
-Relese Candidate Version 0.8.4 - There are two Basic services 
+Release Candidate Version 0.8.4 -
+
+There are two Basic services 
+
 1. Rail-Reversegeocode: RGC
+
 2. Rail-Route 
 
 
