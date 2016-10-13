@@ -1,0 +1,50 @@
+# Aim
+
+Request a rgc service with a geo position to get a list of possible / reasonable responses
+
+Testserver und Request: 
+
+`http://rs.softwareengel.de:8090/railservice/api/1/reversegeocode?p=48.416298%2C9.8952116&type=json&distkm=40&count=10&cache=0&key=xxx`
+
+Response:
+`{`
+   `"queryParams":    {`
+      `"p": ["48.416298,9.8952116"],`
+      `"cache": ["0"],`
+      `"count": ["2"],`
+      `"distkm": ["40"],`
+      `"type": ["json"],`
+      `"key": ["9ddd3e0b82735e701213bb6674978680"]`
+   `},`
+   `"results":    [`
+            `{`
+         `"key": "DB:SNode-1488330",`
+         `"distance_km": 0.2445,`
+         `"long_name": "",`
+         `"short_name": "",`
+         `"type": "",`
+         `"coordinates": "(9.897729456424713, 48.417725235215556)",`
+         `"degree": 60.47052415770088,`
+         `"memberinfolist":          {`
+            `"geographicalName": "Herrlingen",`
+            `"railwayStationCode": "THL"`
+         `},`
+         `"status": "OK"`
+      `},`
+            `{`
+         `"key": "OSMS:894417736",`
+         `"distance_km": 0.2529,`
+         `"long_name": "",`
+         `"short_name": "",`
+         `"type": "",`
+         `"coordinates": "(9.897729456424713, 48.41782408934077)",`
+         `"degree": 58.791214413395664,`
+         `"memberinfolist": {"geographicalName": "Herrlingen"},`
+         `"status": "OK"`
+      `}`
+   `],`
+   `"serverinfo": ""`
+`}`
+
+
+
