@@ -1,4 +1,4 @@
-# Aim: Request a rgc service with a geo position to get a list of possible / reasonable responses
+# Aim: Request a Rail-Reversegeocode (RGC) service with a geo position to get a list of possible / reasonable responses
 
 ## Parameter 
 
