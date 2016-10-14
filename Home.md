@@ -4,7 +4,7 @@ Welcome to the railservices wiki!
 
 Use data to show current and historic data of rail bound traffic 
 
-# Key fearures 
+# Key features 
 
 * POI for railway (next stop, direction)
 * show me rail path between two or many points in history (exactly your path and distance)
