@@ -2,11 +2,11 @@
 
 ## Parameter 
 
-* p: List of Points (lan, lon) - currently pnly one point is supported 
+* p: List of Points (lan, lon) - currently only one point is supported 
 * type: only json currently supported
 * distkm: radius distance for search 
 * count: maximum number of results 
-* cache: 1 or 0 meads to use cache or not 
+* cache: 1 or 0 means to use cache or not 
 * key: user key 
 
 If you want to use the test-server simply reqest a key per mail.
