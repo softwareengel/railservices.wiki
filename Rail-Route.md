@@ -1,4 +1,4 @@
-# Aim: Rail Route Service provides detailed route information for many historical waypoints
+# Aim: Rail Route service provides detailed route information for many historical waypoints
 
 ## Parameter 
 
