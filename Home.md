@@ -7,16 +7,15 @@ Use data to show current and historic data of rail bound traffic
 # Key features 
 
 * POI for railway (next stop, direction)
-* show me rail path between two or many points in history (exactly your path and distance)
+* show me rail path between two or many points in history (exact path and distance)
 * use hitorical data to forcast/ predict some future events
-* beeing fast / Testserver calculating at the moment only for europe
-
+* beeing fast / testserver calculating at the moment only for europe (< 10ms / POI )
 
 # Usage 
 
 Release Candidate Version 0.8.4 -
 
-There are two Basic services 
+There are two basic services 
 
 1. [Rail-Reversegeocode](Rail-Reversegeocode): RGC
 
